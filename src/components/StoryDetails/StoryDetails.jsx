@@ -1,4 +1,3 @@
-/* eslint-disable no-unused-vars -- delete this line when you start writing the code */
 // Step 6: StoryDetails - the page of one story.
 import styles from "./StoryDetails.module.css";
 import default_image from "../../assets/default-news.svg";

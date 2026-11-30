@@ -26,6 +26,7 @@ export default function CreateStory() {
     const urlToImage = image_ref.current.files[0];
 
     const story_obj = {
+      id: crypto.randomUUID(),
       author: author,
       title: title,
       description: description,
