@@ -1,1 +1,116 @@
 /* Styles of Navbar - design it here */
+.all_navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar {
+  display: flex;
+  flex-direction: row;
+  background-color: black;
+  height: 70px;
+  align-items: center;
+}
+
+.pulse_title {
+  margin-left: 20px;
+  color: white;
+  background-color: rgb(191, 2, 2);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 22px;
+  width: 100px;
+  text-align: center;
+  height: 30px;
+}
+
+.news_title {
+  margin-left: 10px;
+  color: white;
+  font-size: 20px;
+}
+
+.buttons {
+  margin-left: 70%;
+  height: 100%;
+  display: flex;
+}
+
+.home_btn,
+.create_story_btn {
+  background: none;
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.home_btn:hover {
+  background-color: rgb(32, 31, 31);
+  border-bottom: 4px solid rgb(191, 2, 2);
+}
+
+.create_story_btn:hover {
+  background-color: rgb(32, 31, 31);
+  border-bottom: 4px solid rgb(191, 2, 2);
+}
+
+.red_line_navbar {
+  background-color: rgb(191, 2, 2);
+  height: 35px;
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+}
+
+.live {
+  background-color: rgb(242, 225, 238);
+  color: rgb(191, 2, 2);
+  border-radius: 2px;
+  font-size: 12px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  width: 40px;
+  height: 15px;
+  margin-left: 20px;
+  text-align: center;
+  font-weight: bold;
+
+  animation: blinks 1.2s infinite;
+}
+
+.headline_p {
+  color: white;
+  margin-left: 10px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.dot {
+  color: white;
+  margin-bottom: 15px;
+  font-size: 28px;
+  margin-left: 10px;
+}
+
+.date_p {
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+@keyframes blinks {
+  0% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.4;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}

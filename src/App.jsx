@@ -8,14 +8,6 @@ import StoryDetails from "./components/StoryDetails/StoryDetails";
 import CreateStory from "./components/CreateStory/CreateStory";
 
 export default function App() {
-  // TODO: useState for the current screen ("home" / "details" / "create")
-  // TODO: useState for the selected story
-  // TODO: always show <Navbar onNavigate={...} />
-  // TODO: conditional rendering:
-  //   "home"    -> <NewsList onSelectStory={...} />   (clicking a card: save the story + go to "details")
-  //   "details" -> <StoryDetails story={selectedStory} />
-  //   "create"  -> <CreateStory />
-
   const [currentScreen, setCurrentScreen] = useState("home");
   const [selectedStory, setSelectedStory] = useState(null);
 
