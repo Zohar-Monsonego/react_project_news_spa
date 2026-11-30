@@ -2,7 +2,7 @@
 // Step 5: NewsList - the list of all the stories (the home screen).
 import styles from "./NewsList.module.css";
 import { useContext } from "react";
-import NewsContext from "../../context/NewsContext.js";
+import { NewsContext } from "../../context/NewsContext.js";
 import NewsStory from "../NewsStory/NewsStory.jsx";
 
 /**
