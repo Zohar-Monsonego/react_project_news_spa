@@ -1,1 +1,6 @@
 /* Styles of NewsStory - design it here */
+
+.card {
+  display: flex;
+  flex-direction: column;
+}

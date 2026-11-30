@@ -1,6 +1,6 @@
-/* eslint-disable no-unused-vars -- delete this line when you start writing the code */
 // Step 4: NewsStory - the card of one story.
-import styles from './NewsStory.module.css'
+import styles from "./NewsStory.module.css";
+import default_image from "../../assets/default-news.svg";
 
 /**
  * @param {object} props
@@ -10,7 +10,17 @@ import styles from './NewsStory.module.css'
  * @param {() => void} props.onClick - call it when the card is clicked
  */
 export default function NewsStory({ author, title, urlToImage, onClick }) {
-  // TODO: a card (styles.card) with an <img>, the title and the author
-  // TODO: clicking the card calls onClick
-  return null
+  return (
+    <div className={styles.card} onClick={onClick}>
+      <img
+        className={styles.card_img}
+        src={urlToImage ?? default_image}
+        alt="The image could not load"
+      />
+
+      <p className={styles.card_title}>{title}</p>
+
+      <span className={styles.author_card}>{author}</span>
+    </div>
+  );
 }
