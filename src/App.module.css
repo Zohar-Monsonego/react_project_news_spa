@@ -1,4 +1,7 @@
 /* Styles of App - design it here */
+.all_page {
+  background-color: rgb(227, 228, 231);
+}
 .navbar {
   position: sticky;
   top: 0;

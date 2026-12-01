@@ -13,20 +13,26 @@ export default function NewsList({ onSelectStory }) {
   const { stories, loading } = useContext(NewsContext);
   return (
     <>
+      <div className={styles.title_div}>
+        <h1 className={styles.title}>TOP STORIES</h1>
+      </div>
+
       {loading ? (
         <p className={styles.loading_p}>Loading...</p>
       ) : (
-        stories.map((story) => {
-          return (
-            <NewsStory
-              key={story.id ?? story.url}
-              author={story.author}
-              title={story.title}
-              urlToImage={story.urlToImage}
-              onClick={() => onSelectStory(story)}
-            />
-          );
-        })
+        <div className={styles.stories_container}>
+          {stories.map((story) => {
+            return (
+              <NewsStory
+                key={story.id ?? story.url}
+                author={story.author}
+                title={story.title}
+                urlToImage={story.urlToImage}
+                onClick={() => onSelectStory(story)}
+              />
+            );
+          })}
+        </div>
       )}
     </>
   );

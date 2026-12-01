@@ -22,11 +22,15 @@ export default function App() {
 
   return (
     <>
-      <Navbar onNavigate={onNavigate} />
+      <div className={styles.all_page}>
+        <Navbar onNavigate={onNavigate} />
 
-      {currentScreen === "home" && <NewsList onSelectStory={onSelectedStory} />}
-      {currentScreen === "details" && <StoryDetails story={selectedStory} />}
-      {currentScreen === "create" && <CreateStory />}
+        {currentScreen === "home" && (
+          <NewsList onSelectStory={onSelectedStory} />
+        )}
+        {currentScreen === "details" && <StoryDetails story={selectedStory} />}
+        {currentScreen === "create" && <CreateStory />}
+      </div>
     </>
   );
 }
