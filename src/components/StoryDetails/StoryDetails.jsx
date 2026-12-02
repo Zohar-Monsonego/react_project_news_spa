@@ -11,7 +11,7 @@ export default function StoryDetails({ story }) {
     <div className={styles.story_div}>
       <h1 className={styles.story_title}>{story.title}</h1>
 
-      <span className={styles.story_author}>{story.author}</span>
+      <span className={styles.story_author}>{`by ${story.author}`}</span>
 
       <img
         className={styles.story_img}

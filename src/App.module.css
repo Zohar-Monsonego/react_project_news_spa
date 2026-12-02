@@ -1,6 +1,7 @@
 /* Styles of App - design it here */
 .all_page {
   background-color: rgb(227, 228, 231);
+  padding-bottom: 30px;
 }
 .navbar {
   position: sticky;

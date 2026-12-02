@@ -20,7 +20,7 @@ export default function NewsStory({ author, title, urlToImage, onClick }) {
 
       <p className={styles.card_title}>{title}</p>
 
-      <span className={styles.author_card}>{author}</span>
+      <span className={styles.author_card}>{`by ${author}`}</span>
     </div>
   );
 }

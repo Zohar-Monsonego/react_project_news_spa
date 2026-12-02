@@ -1,1 +1,44 @@
 /* Styles of StoryDetails - design it here */
+
+.story_div {
+  display: flex;
+  flex-direction: column;
+  width: 55%;
+  height: 90%;
+  margin-left: 23%;
+  background-color: white;
+  margin-top: 30px;
+  border-top: 4px solid rgb(191, 2, 2);
+  align-items: center;
+}
+
+.story_title {
+  width: 80%;
+  color: black;
+}
+
+.story_author {
+  color: black;
+  font-weight: bold;
+  border-bottom: 1px solid rgb(233, 228, 228);
+  height: 40px;
+  width: 80%;
+}
+
+.story_img {
+  width: 80%;
+  height: 600px;
+  margin-top: 20px;
+}
+
+.story_desc {
+  color: black;
+  font-size: 20px;
+  font-weight: bold;
+  width: 80%;
+}
+
+.story_content {
+  color: black;
+  width: 80%;
+}

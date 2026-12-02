@@ -49,74 +49,80 @@ export default function CreateStory() {
   }
   return (
     <>
-      {is_story_added && (
-        <p className={styles.successfull_message}>
-          ✓ Story created successfully!
-        </p>
-      )}
-      <form className={styles.form} onSubmit={handleSubmit}>
-        <label htmlFor="title" className={styles.inputs_labels}>
-          TITLE
-        </label>
-        <input
-          id="title"
-          type="text"
-          ref={title_ref}
-          className={styles.title_input}
-          placeholder="A strong headline"
-          onChange={() => setIsStoryAdded(false)}
-        />
+      <div className={styles.create_story_page}>
+        <div className={styles.create_story_title}>
+          <h1 className={styles.title}>CREATE A STORY</h1>
+        </div>
 
-        <label htmlFor="author" className={styles.inputs_labels}>
-          AUTHOR
-        </label>
-        <input
-          id="author"
-          type="text"
-          ref={author_ref}
-          className={styles.author_input}
-          placeholder="Who wrote it?"
-          onChange={() => setIsStoryAdded(false)}
-        />
+        {is_story_added && (
+          <p className={styles.successfull_message}>
+            ✓ Story created successfully!
+          </p>
+        )}
+        <form className={styles.form} onSubmit={handleSubmit}>
+          <label htmlFor="title" className={styles.inputs_labels}>
+            TITLE
+          </label>
+          <input
+            id="title"
+            type="text"
+            ref={title_ref}
+            className={styles.title_input}
+            placeholder="A strong headline"
+            onChange={() => setIsStoryAdded(false)}
+          />
 
-        <label htmlFor="description" className={styles.inputs_labels}>
-          DESCRIPTION
-        </label>
-        <input
-          id="description"
-          type="text"
-          ref={description_ref}
-          className={styles.description_input}
-          placeholder="One or two sentences"
-          onChange={() => setIsStoryAdded(false)}
-        />
+          <label htmlFor="author" className={styles.inputs_labels}>
+            AUTHOR
+          </label>
+          <input
+            id="author"
+            type="text"
+            ref={author_ref}
+            className={styles.author_input}
+            placeholder="Who wrote it?"
+            onChange={() => setIsStoryAdded(false)}
+          />
 
-        <label htmlFor="content" className={styles.inputs_labels}>
-          CONTENT
-        </label>
-        <textarea
-          id="content"
-          ref={content_ref}
-          className={styles.content_input}
-          placeholder="The full story"
-          onChange={() => setIsStoryAdded(false)}
-        />
+          <label htmlFor="description" className={styles.inputs_labels}>
+            DESCRIPTION
+          </label>
+          <input
+            id="description"
+            type="text"
+            ref={description_ref}
+            className={styles.description_input}
+            placeholder="One or two sentences"
+            onChange={() => setIsStoryAdded(false)}
+          />
 
-        <label htmlFor="image" className={styles.inputs_labels}>
-          IMAGE
-        </label>
-        <input
-          id="image"
-          type="file"
-          ref={image_ref}
-          className={styles.image_input}
-          onChange={() => setIsStoryAdded(false)}
-        />
+          <label htmlFor="content" className={styles.inputs_labels}>
+            CONTENT
+          </label>
+          <textarea
+            id="content"
+            ref={content_ref}
+            className={styles.content_input}
+            placeholder="The full story"
+            onChange={() => setIsStoryAdded(false)}
+          />
 
-        <button className={styles.submit_button} type="submit">
-          Publish
-        </button>
-      </form>
+          <label htmlFor="image" className={styles.inputs_labels}>
+            IMAGE
+          </label>
+          <input
+            id="image"
+            type="file"
+            ref={image_ref}
+            className={styles.image_input}
+            onChange={() => setIsStoryAdded(false)}
+          />
+
+          <button className={styles.submit_button} type="submit">
+            Publish
+          </button>
+        </form>
+      </div>
     </>
   );
 }
